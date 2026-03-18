@@ -1,0 +1,7 @@
+streamlit
+groq
+python-dotenv
+Pillow
+flask
+flask-cors
+gunicorn
